@@ -2,13 +2,13 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
 
 PackageIdentifier: mthorngaard.InstallScout
-PackageVersion: 1.10.5.0
+PackageVersion: 1.10.7.0
 InstallerLocale: en-US
 InstallerType: wix
-ProductCode: '{A917601E-3652-4F21-9D2F-1AE87AB4A39B}'
+ProductCode: '{32020D2B-1A11-4013-BBBB-F2767E2F41C8}'
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/mthorngaard/InstallScout-releases/releases/download/v1.10.5/InstallScout.msi
-  InstallerSha256: 7B014F7DA39CE00C66124EF06069019AEECD3F075E93B3DE73BBD3C54F43382A
+  InstallerUrl: https://github.com/mthorngaard/InstallScout-releases/releases/download/v1.10.7/InstallScout.msi
+  InstallerSha256: 533C35C61665F0D684B92C2129BF65A7363982DFD877A21C6C660AD5CCA49AA9
 ManifestType: installer
 ManifestVersion: 1.12.0
